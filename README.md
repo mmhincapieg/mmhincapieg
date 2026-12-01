@@ -2,8 +2,7 @@
 
 I am a biological engineer who keeps wondering how biotechnology and data tools fit together when you are trying to fix actual problems with microbes. It seems like that mix is what pulls me in most of the time. 
 
-My path started with field work in the Colombian lowlands where we looked for yeast inside social wasp nests. From there the work moved into looking at yeast from local coffee fermentation and then some time in a lab at the University of Vienna. I think the shift from collecting samples outside to handling sequences on a computer is the part that still feels new to me.
-
+My path started with field work in the Colombian lowlands where we looked for yeast inside social wasp nests. From there the work moved into looking at yeast from local coffee fermentation and then some time in a lab at the University of Vienna. 
 
 <img width="1439" height="766" alt="github_README_header" src="https://github.com/user-attachments/assets/a9f1b659-64f5-4691-b9bb-5b7cc95d9fbb" />
 
@@ -45,9 +44,9 @@ My thesis project focused on native yeast from coffee wet fermentation. We used 
 
 ---
 
-## 📫 Let's connect!
+## Let's connect!
 
-Always open to talk about microbes and science, coffee or scientific diplomacy
+Always open to talk about microbes and science or coffee
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_me-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](www.linkedin.com/in/maria-manuela-hincapie)
 [![Email](https://img.shields.io/badge/Email-Send_me_a_message-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mariamanuelahincapie@gmail.com)
