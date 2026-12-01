@@ -1,27 +1,17 @@
-# ¡Hola! I'm María Manuela 👋
-### Biological Engineer | Bioinformatics & Data Science Enthusiast 🧬💻
+# ¡Hola! I'm María Manuela
 
-I am a **biological engineer** curious about how biotechnology, data science, and bioinformatics come together to solve real-world problems — one microbe at a time. 🦠
+I am a biological engineer who keeps wondering how biotechnology and data tools fit together when you are trying to fix actual problems with microbes. It seems like that mix is what pulls me in most of the time. 
 
-My path has taken me from tropical field expeditions in the Colombian lowlands, hunting yeast in social wasp nests, to genomic analysis of native coffee fermentation yeast, all the way to training in a laboratory at the University of Vienna.
+My path started with field work in the Colombian lowlands where we looked for yeast inside social wasp nests. From there the work moved into looking at yeast from local coffee fermentation and then some time in a lab at the University of Vienna. I think the shift from collecting samples outside to handling sequences on a computer is the part that still feels new to me.
+
 
 <img width="1439" height="766" alt="github_README_header" src="https://github.com/user-attachments/assets/a9f1b659-64f5-4691-b9bb-5b7cc95d9fbb" />
 
 From data collection to data visualization
 
-> 🌍 **Currently:** Open to data analysis and research assistant positions in Colombia and internationally.
-> 
-> 🚀 **Right now:** Leveling up my data skills with the DataCamp *Data Analyst with Python* track (pandas & visualization).
+Right now I am looking for data analysis or research assistant roles both in Colombia and elsewhere. At the same time I am going through the DataCamp track on Python for data analysis which covers pandas and some visualization work. 
 
----
-
-## 🔬 What gets me excited
-
-*   **Genomics & Bioinformatics:** My senior thesis characterised native yeast from Colombian coffee wet fermentation, utilizing BLAST-based identification, IQ-TREE phylogenetics, genome annotation, and building a reproducible Python-automated pipeline.
-*   **Wet Lab Microbiology:** Cultivation in plates, flasks, and bioreactors • DNA extraction • PCR • Western blotting.
-*   **Data Done Right:** Structuring Darwin Core databases published through SiB Colombia (GBIF), alongside rigorous data integrity, validation, and QC.
-
----
+My thesis project focused on native yeast from coffee wet fermentation. We used BLAST for identification followed by phylogenetics and genome annotation and ended up building a Python pipeline that could run the steps again without much manual work. Wet lab parts included growing cultures in different setups along with DNA extraction and PCR. On the data side there was work structuring records for Darwin Core so they could be shared through SiB Colombia which also meant checking integrity and running validation steps. Some of that still feels a bit messy when I look back at it.
 
 ## 🛠️ Toolbox & Technologies
 
@@ -49,7 +39,7 @@ From data collection to data visualization
 
 ## 📂 What you'll find in my repositories
 
-| 🎬 Data Analysis | 🧬 Bioinformatics | 📚 Academic Archive |
+| 👩🏻‍💻 Data Analysis | 🧬 Bioinformatics | 📚 Academic Archive |
 | :--- | :--- | :--- |
 | **[DataCamp_DataAnalyst_Python](https://github.com/mmhincapieg/DataCamp_DataAnalyst_Python)**<br><br>Pandas & data visualization projects, including Netflix dataset explorations. *More to come!* | **[Senior Thesis Pipelines](https://github.com/mmhincapieg/SeniorThesis-coffee-yeast-genome-annotation-)**<br><br>Custom bioinformatics pipelines and automation scripts from my Biological Engineering Degree thesis. | **[Course Assignments](https://github.com/mmhincapieg/Classes_ProgBiosciences)**<br><br>Uploaded post-graduation to document my learning path. They reflect where I started, not where I am now.
 
